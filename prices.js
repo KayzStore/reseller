@@ -33,7 +33,7 @@ const KAYZ_PRICES = {
   wa_pengikut_min: 10,
   wa_pengikut_permanent: true,
 
-  wa_reaction_rate: 2,
+  wa_reaction_rate: 38,
   wa_reaction_min: 10,
   wa_reaction_permanent: true,
 
