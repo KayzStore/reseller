@@ -29,7 +29,7 @@ const KAYZ_PRICES = {
 
 
   // ---------------- WHATSAPP (WA) ----------------
-  wa_pengikut_rate: 20,
+  wa_pengikut_rate: 30,
   wa_pengikut_min: 10,
   wa_pengikut_permanent: true,
 
